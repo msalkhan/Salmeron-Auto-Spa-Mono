@@ -1,0 +1,6 @@
+{
+  "name": "Salmeron Auto Spa",
+  "description": "Precision hand car wash and full auto detailing for trucks, SUVs & cars in Porter, TX 77365. Open Mon–Sat 9 AM – 5 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
